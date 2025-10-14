@@ -1,15 +1,10 @@
 /* Importação das fontes que definimos no HTML */
 @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Roboto:wght@400;500&display=swap');
 
-/* AQUI definimos o tamanho da fonte do elemento raiz (root). 
-   Isto será a base para todas as nossas unidades 'rem'. */
 html {
-    /* ALTERAÇÃO: Reduzimos a fonte base de 18px para 16px. 
-       Isso afeta todas as unidades 'rem' da página. */
     font-size: 16px; 
 }
 
-/* Estilos gerais para toda a página */
 body {
     font-family: 'Roboto', sans-serif;
     line-height: 1.6;
@@ -17,11 +12,9 @@ body {
     color: #333;
     margin: 0;
     padding: 20px;
-    /* O tamanho da fonte do body agora é 1rem, ou seja, 100% do tamanho da raiz (16px) */
     font-size: 1rem; 
 }
 
-/* O contêiner que limita a largura do conteúdo e o centra na página */
 .container {
     max-width: 800px;
     margin: 0 auto;
@@ -31,7 +24,6 @@ body {
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
-/* Estilo do cabeçalho */
 header {
     text-align: center;
     border-bottom: 2px solid #e0cda9;
@@ -41,27 +33,23 @@ header {
 
 header h1 {
     font-family: 'Merriweather', serif;
-    /* ALTERAÇÃO: de 2.8rem para 2.5rem */
     font-size: 2.5rem; 
     color: #8b4513;
     margin: 0;
 }
 
 header .subtitulo {
-    /* ALTERAÇÃO: de 1.3rem para 1.15rem */
     font-size: 1.15rem;
     color: #777;
     margin-top: 5px;
 }
 
-/* Estilo para as seções de conteúdo */
 section {
     margin-bottom: 30px;
 }
 
 h2 {
     font-family: 'Merriweather', serif;
-    /* ALTERAÇÃO: de 2rem para 1.8rem. Este é o título do seu print. */
     font-size: 1.8rem;
     color: #a0522d;
     border-bottom: 1px solid #f0e6d6;
@@ -69,7 +57,6 @@ h2 {
     margin-bottom: 15px;
 }
 
-/* Estilo para a seção de biografia, para colocar a imagem ao lado do texto */
 .secao-biografia {
     display: flex;
     align-items: center;
